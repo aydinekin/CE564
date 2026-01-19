@@ -1,0 +1,52 @@
+<!--  generated on 2026-01-17 20:20:24 by Eclipse SUMO netedit Version 1.24.0
+ -->
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+
+    <!-- Detectors -->
+    <inductionLoop id="e10-1" lane="e9_2" pos="994.60" period="60.00" file="e10-1.xml"/>
+    <inductionLoop id="e10-2" lane="e9_1" pos="994.65" period="60.00" file="e10-2.xml"/>
+    <inductionLoop id="e10-3" lane="e9_0" pos="994.60" period="60.00" file="e10-3.xml"/>
+
+    <inductionLoop id="e1_1" lane="e0_2" pos="5.05" period="60.00" file="e1_1.xml"/>
+    <inductionLoop id="e1_2" lane="e0_1" pos="4.97" period="60.00" file="e1_2.xml"/>
+    <inductionLoop id="e1_3" lane="e0_0" pos="4.89" period="60.00" file="e1_3.xml"/>
+
+    <inductionLoop id="e2_1" lane="e1_2" pos="3.85" period="60.00" file="e2_1.xml"/>
+    <inductionLoop id="e2_2" lane="e1_1" pos="3.78" period="60.00" file="e2_2.xml"/>
+    <inductionLoop id="e2_3" lane="e1_0" pos="4.12" period="60.00" file="e2_3.xml"/>
+
+    <inductionLoop id="e3-1" lane="e2_2" pos="3.54" period="60.00" file="e3-1.xml"/>
+    <inductionLoop id="e3-2" lane="e2_1" pos="3.37" period="60.00" file="e3-2.xml"/>
+    <inductionLoop id="e3-3" lane="e2_0" pos="3.46" period="60.00" file="e3-3.xml"/>
+
+    <inductionLoop id="e4-1" lane="e3_2" pos="4.28" period="60.00" file="e4-1.xml"/>
+    <inductionLoop id="e4-2" lane="e3_1" pos="4.09" period="60.00" file="e4-2.xml"/>
+    <inductionLoop id="e4-3" lane="e3_0" pos="4.14" period="60.00" file="e4-3.xml"/>
+
+    <inductionLoop id="e5-1" lane="e4_2" pos="4.46" period="60.00" file="e5-1.xml"/>
+    <inductionLoop id="e5-2" lane="e4_1" pos="4.46" period="60.00" file="e5-2.xml"/>
+    <inductionLoop id="e5-3" lane="e4_0" pos="4.39" period="60.00" file="e5-3.xml"/>
+
+    <inductionLoop id="e6-1" lane="e6_2" pos="4.27" period="60.00" file="e6-1.xml"/>
+    <inductionLoop id="e6-2" lane="e6_1" pos="3.94" period="60.00" file="e6-2.xml"/>
+    <inductionLoop id="e6-3" lane="e6_0" pos="3.78" period="60.00" file="e6-3.xml"/>
+
+    <inductionLoop id="e7-1" lane="e7_2" pos="3.61" period="60.00" file="e7-1.xml"/>
+    <inductionLoop id="e7-2" lane="e7_1" pos="3.30" period="60.00" file="e7-2.xml"/>
+    <inductionLoop id="e7-3" lane="e7_0" pos="3.30" period="60.00" file="e7-3.xml"/>
+
+    <inductionLoop id="e8-1" lane="e8_2" pos="4.39" period="60.00" file="e8-1.xml"/>
+    <inductionLoop id="e8-2" lane="e8_1" pos="4.33" period="60.00" file="e8-2.xml"/>
+    <inductionLoop id="e8-3" lane="e8_0" pos="3.92" period="60.00" file="e8-3.xml"/>
+
+    <inductionLoop id="e9-1" lane="e9_2" pos="4.41" period="60.00" file="e9-1.xml"/>
+    <inductionLoop id="e9-2" lane="e9_1" pos="4.37" period="60.00" file="e9-2.xml"/>
+    <inductionLoop id="e9-3" lane="e9_0" pos="4.28" period="60.00" file="e9-3.xml"/>
+
+    <!-- Ramp detectors -->
+    <inductionLoop id="r1" lane="ramp_0" pos="6.95" period="60.00" file="r1.xml"/>
+    <inductionLoop id="r2" lane="ramp_0" pos="1352.78" period="60.00" file="r2.xml"/>
+    <inductionLoop id="r3" lane="ramp_0" pos="2407.54" period="60.00" file="r3.xml"/>
+
+</additional>

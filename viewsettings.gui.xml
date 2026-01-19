@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<viewsettings>
+    <viewport zoom="500" x="5000" y="0" angle="0"/>
+    <scheme name="real world"/>
+    <background backgroundColor="255,255,255,255" showGrid="true" gridXSize="100.0" gridYSize="100.0"/>
+    <edges>
+        <laneEdgeColorer>
+            <scheme name="by speed" colorer="0"/>
+        </laneEdgeColorer>
+        <scaleValue value="33.33"/>
+        <laneShowBorders value="true"/>
+        <showLinkDecals value="true"/>
+        <showLinkRules value="true"/>
+        <showRails value="false"/>
+        <hideConnectors value="false"/>
+        <laneWidth value="1.5"/>
+        <showLaneDirection value="false"/>
+        <widthExaggeration value="1.0"/>
+        <minSize value="1.0"/>
+    </edges>
+    <vehicles>
+        <vehicleQuality value="1"/>
+        <vehicleSize value="2.0"/>
+        <vehicleColorer>
+            <scheme name="given" colorer="0"/>
+        </vehicleColorer>
+        <vehicleName_show value="false"/>
+        <vehicleValue_show value="false"/>
+        <vehicleText_show value="false"/>
+    </vehicles>
+    <persons>
+        <personSize value="1.0"/>
+        <personColorer>
+            <scheme name="given" colorer="0"/>
+        </personColorer>
+    </persons>
+    <junctions>
+        <junctionSize value="3.0"/>
+        <junctionColorer>
+            <scheme name="given" colorer="0"/>
+        </junctionColorer>
+        <drawShape value="true"/>
+        <drawCrossingsAndWalkingAreas value="true"/>
+    </junctions>
+    <additionals>
+        <addSize value="2.0"/>
+        <addColorer>
+            <scheme name="given" colorer="0"/>
+        </addColorer>
+    </additionals>
+    <pois>
+        <poiSize value="1.0"/>
+        <poiColorer>
+            <scheme name="given" colorer="0"/>
+        </poiColorer>
+    </pois>
+    <polys>
+        <polySize value="1.0"/>
+        <polyColorer>
+            <scheme name="given" colorer="0"/>
+        </polyColorer>
+    </polys>
+    <legend>
+        <showSizeLegend value="false"/>
+        <showColorLegend value="false"/>
+    </legend>
+</viewsettings>

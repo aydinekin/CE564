@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<edges>
+    <!-- Mainline edges - 10 segments of 1 km each, 3 lanes, speed 33.33 m/s (120 km/h) -->
+    <edge id="e0" from="n0" to="n1" priority="75" numLanes="3" speed="33.33"/>
+    <edge id="e1" from="n1" to="n2" priority="75" numLanes="3" speed="33.33"/>
+    <edge id="e2" from="n2" to="n3" priority="75" numLanes="3" speed="33.33"/>
+    <edge id="e3" from="n3" to="n4" priority="75" numLanes="3" speed="33.33"/>
+    <edge id="e4" from="n4" to="n5" priority="75" numLanes="3" speed="33.33"/>
+    <edge id="e5" from="n5" to="n6" priority="75" numLanes="3" speed="33.33"/>
+    <edge id="e6" from="n6" to="n7" priority="75" numLanes="3" speed="33.33"/>
+    <edge id="e7" from="n7" to="n8" priority="75" numLanes="3" speed="33.33"/>
+    <edge id="e8" from="n8" to="n9" priority="75" numLanes="3" speed="33.33"/>
+    <edge id="e9" from="n9" to="n10" priority="75" numLanes="3" speed="33.33"/>
+    
+    <!-- On-ramp edge (500 m long, 1 lane, merging at n5) -->
+    <edge id="ramp" from="ramp_start" to="n5" priority="50" numLanes="1" speed="20.0"/>
+</edges>

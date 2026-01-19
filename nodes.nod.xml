@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<nodes>
+    <!-- Mainline nodes - 10 km highway divided into 1 km segments -->
+    <!-- Each segment is 1000 m, so nodes are spaced 1000 m apart -->
+    <node id="n0" x="0.0" y="0.0" type="priority"/>
+    <node id="n1" x="1000.0" y="0.0" type="priority"/>
+    <node id="n2" x="2000.0" y="0.0" type="priority"/>
+    <node id="n3" x="3000.0" y="0.0" type="priority"/>
+    <node id="n4" x="4000.0" y="0.0" type="priority"/>
+    <node id="n5" x="5000.0" y="0.0" type="priority"/>
+    <node id="n6" x="6000.0" y="0.0" type="priority"/>
+    <node id="n7" x="7000.0" y="0.0" type="priority"/>
+    <node id="n8" x="8000.0" y="0.0" type="priority"/>
+    <node id="n9" x="9000.0" y="0.0" type="priority"/>
+    <node id="n10" x="10000.0" y="0.0" type="priority"/>
+    
+    <!-- On-ramp nodes (merging at n5, 5 km point) -->
+    <node id="ramp_start" x="5000.0" y="500.0" type="priority"/>
+    <!-- ramp_merge is the same as n5 for proper merging -->
+</nodes>

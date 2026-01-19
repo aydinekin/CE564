@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+    <input>
+        <net-file value="net.net.xml"/>
+        <route-files value="low_traffic.rou.xml"/>
+		<additional-files value="incident.add.xml,addper1km.add.xml"/>
+    </input>
+    
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+        <step-length value="0.1"/>
+    </time>
+    
+    <processing>
+        <ignore-route-errors value="true"/>
+    </processing>
+    
+    <report>
+        <verbose value="true"/>
+        <no-warnings value="false"/>
+    </report>
+    
+    <gui_only>
+        <gui-settings-file value="viewsettings.gui.xml"/>
+    </gui_only>
+</configuration>

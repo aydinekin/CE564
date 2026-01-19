@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<routes>
+    <!-- Vehicle types -->
+    <vType id="car" vClass="passenger" maxSpeed="33.33" accel="2.6" decel="4.5" sigma="0.5" length="5.0" minGap="2.5"/>
+    <!-- Incident vehicle type - larger and more visible -->
+    <vType id="incident_car" vClass="passenger" maxSpeed="33.33" accel="2.6" decel="4.5" sigma="0.5" length="8.0" minGap="2.5" color="255,0,0"/>
+    
+    <!-- Mainline traffic - heavy traffic scenario (near or above capacity) -->
+    <!-- Capacity: ~2000 veh/h per lane = 6000 veh/h total for 3 lanes -->
+    <!-- Flow: ~5400 veh/h (90% of capacity) -->
+    <!-- Over 3600s: ~5400 vehicles total -->
+    <flow id="mainline_flow" type="car" begin="0" end="3600" period="0.67" departLane="best" departSpeed="max">
+        <route edges="e0 e1 e2 e3 e4 e5 e6 e7 e8 e9"/>
+    </flow>
+    
+    <!-- On-ramp traffic - heavy traffic scenario -->
+    <!-- Flow: ~600 veh/h (high ramp demand) -->
+    <!-- Over 3600s: ~600 vehicles total -->
+    <flow id="ramp_flow" type="car" begin="0" end="3600" period="6.0" departLane="best" departSpeed="max">
+        <route edges="ramp e5 e6 e7 e8 e9"/>
+    </flow>
+    
+    <!-- Incident: Stopped vehicle on edge e5 (incident location at 6 km) -->
+    <!-- Vehicle stops at 900s, incident lasts 600s (until 1500s) -->
+    <!-- The vehicle will be inserted and stopped on lane e5_0 (rightmost lane) -->
+    <!-- After the incident clears, the vehicle continues through the highway -->
+    <vehicle id="incident_vehicle" type="incident_car" depart="900" departLane="0" departPos="100.0" departSpeed="0" color="255,0,0">
+        <route edges="e5 e6 e7 e8 e9"/>
+        <stop lane="e5_0" endPos="100.0" duration="600" until="1500"/>
+    </vehicle>
+</routes>

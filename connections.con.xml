@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<connections>
+    <!-- On-ramp merging connections -->
+    <!-- Ramp lane 0 can merge into mainline lanes 0, 1, or 2 -->
+    <connection from="ramp" to="e5" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from="ramp" to="e5" fromLane="0" toLane="1" dir="s" state="M"/>
+    <connection from="ramp" to="e5" fromLane="0" toLane="2" dir="s" state="M"/>
+    
+    <!-- Mainline through connections at n5 -->
+    <connection from="e4" to="e5" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from="e4" to="e5" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from="e4" to="e5" fromLane="2" toLane="2" dir="s" state="M"/>
+</connections>

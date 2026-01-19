@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<additional>
+    <!-- Loop detectors before and after the incident -->
+    <!-- Incident is on edge e5 (between n5 and n6, at 6 km point) -->
+    <!-- Detector before incident: on edge e4 (before n5) -->
+    <!-- Detector after incident: on edge e6 (after n6) -->
+    
+    <!-- Detector before incident (on e4, near the end) -->
+    <inductionLoop id="detector_before" lane="e4_0" pos="950.0" freq="60.0" file="detector_before_output.xml">
+        <param key="speed" value="true"/>
+        <param key="flow" value="true"/>
+        <param key="occupancy" value="true"/>
+    </inductionLoop>
+    <inductionLoop id="detector_before_lane1" lane="e4_1" pos="950.0" freq="60.0" file="detector_before_output.xml">
+        <param key="speed" value="true"/>
+        <param key="flow" value="true"/>
+        <param key="occupancy" value="true"/>
+    </inductionLoop>
+    <inductionLoop id="detector_before_lane2" lane="e4_2" pos="950.0" freq="60.0" file="detector_before_output.xml">
+        <param key="speed" value="true"/>
+        <param key="flow" value="true"/>
+        <param key="occupancy" value="true"/>
+    </inductionLoop>
+    
+    <!-- Detector after incident (on e6, near the beginning) -->
+    <inductionLoop id="detector_after" lane="e6_0" pos="50.0" freq="60.0" file="detector_after_output.xml">
+        <param key="speed" value="true"/>
+        <param key="flow" value="true"/>
+        <param key="occupancy" value="true"/>
+    </inductionLoop>
+    <inductionLoop id="detector_after_lane1" lane="e6_1" pos="50.0" freq="60.0" file="detector_after_output.xml">
+        <param key="speed" value="true"/>
+        <param key="flow" value="true"/>
+        <param key="occupancy" value="true"/>
+    </inductionLoop>
+    <inductionLoop id="detector_after_lane2" lane="e6_2" pos="50.0" freq="60.0" file="detector_after_output.xml">
+        <param key="speed" value="true"/>
+        <param key="flow" value="true"/>
+        <param key="occupancy" value="true"/>
+    </inductionLoop>
+    
+</additional>
